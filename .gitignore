@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# IDE
+.vscode/
+
+# ML artifacts
+*.joblib
+*.pkl
+pipeline/
+
+# Preprocessing outputs
+preprocessing/obesity_preprocessing/
+preprocessing/*.csv
